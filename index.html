@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ - Tech Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="bracket">[</span>MJ<span class="bracket">]</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="#about" class="nav-link">ABOUT</a>
+                    <a href="#projects" class="nav-link">PROJECTS</a>
+                    <a href="#skills" class="nav-link">SKILLS</a>
+                    <a href="#contact" class="nav-link">CONTACT</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line" data-text="INFORMATION">INFORMATION</span>
+                    <span class="title-line" data-text="TECHNOLOGY">TECHNOLOGY</span>
+                    <span class="title-line highlight" data-text="STUDENT">STUDENT</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <p>IoT Systems • Web Development • Community Security</p>
+                    <p class="glitch-text">Building the future, one commit at a time.</p>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
+                    <a href="#contact" class="btn-secondary">GET IN TOUCH</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <pre><code><span class="code-comment">// System Status</span>
+<span class="code-keyword">const</span> developer = {
+  <span class="code-property">status</span>: <span class="code-string">'online'</span>,
+  <span class="code-property">location</span>: <span class="code-string">'PH'</span>,
+  <span class="code-property">interests</span>: [
+    <span class="code-string">'IoT'</span>,
+    <span class="code-string">'Web Dev'</span>,
+    <span class="code-string">'AI/ML'</span>,
+    <span class="code-string">'Security'</span>
+  ]
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> ABOUT
+            </h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="large-text">4th year BSIT student seeking internship opportunities with hands-on experience in IoT development, web scraping, and community moderation.</p>
+                    <p>I specialize in building full-stack solutions that bridge hardware and software - from ESP32-based aquaculture monitoring systems to Laravel web applications. Currently organizing coding workshops and moderating cryptocurrency communities while exploring new opportunities in software development.</p>
+                    <p>My work combines technical depth with practical problem-solving, delivering real-world solutions through innovative technology projects.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Featured Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Learning</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span> FEATURED PROJECTS
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1: CrabTrack -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">CrabTrack</h3>
+                        <span class="project-category">IoT • Firebase</span>
+                    </div>
+                    <p class="project-description">
+                        Real-time aquaculture monitoring system using ESP32 microcontrollers and Firebase integration. Tracks water parameters and environmental conditions for optimal crab farming.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">IoT</span>
+                        <span class="tech-tag">Android</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- Project 4: Web Scraping Suite -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Aquaculture Data Scraper</h3>
+                        <span class="project-category">Web Dev • Data</span>
+                    </div>
+                    <p class="project-description">
+                        Comprehensive web scraping system built with Laravel 11 and MySQL for collecting aquaculture research data including indoor farming techniques and RAS parameters.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Laravel 11</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Web Scraping</span>
+                        <span class="tech-tag">PHP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- Project 5: Discord Moderation Tools -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Crypto Community Tools</h3>
+                        <span class="project-category">Security • Browser Extension</span>
+                    </div>
+                    <p class="project-description">
+                        Browser extensions and moderation bots for cryptocurrency Discord communities. Features canned responses, verification systems, and security guidance tools.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Browser Extension</span>
+                        <span class="tech-tag">Discord API</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span> TECHNICAL SKILLS
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">IoT & Hardware</h3>
+                    <ul class="skill-list">
+                        <li>ESP32 Development</li>
+                        <li>Firebase Integration</li>
+                        <li>Sensor Systems</li>
+                        <li>WiFi Management</li>
+                        <li>Android Development</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Web Development</h3>
+                    <ul class="skill-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Laravel 11</li>
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                        <li>Web Scraping</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">AI & Machine Learning</h3>
+                    <ul class="skill-list">
+                        <li>YOLOv8</li>
+                        <li>Computer Vision</li>
+                        <li>Python</li>
+                        <li>Model Training</li>
+                        <li>AI Integration</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools & Technologies</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Discord API</li>
+                        <li>Browser Extensions</li>
+                        <li>Community Moderation</li>
+                        <li>Security Best Practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span> GET IN TOUCH
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p class="large-text">Interested in collaborating on IoT projects, web development, or community tools?</p>
+                    <p>I'm always open to discussing new opportunities, technical challenges, or just connecting with fellow developers. Whether you need help with ESP32 systems, Laravel development, or crypto community management, feel free to reach out.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:your.email@example.com" class="contact-btn">
+                        <span class="btn-icon">✉</span>
+                        Email Me
+                    </a>
+                    <a href="https://github.com/yourusername" target="_blank" class="contact-btn">
+                        <span class="btn-icon">⚡</span>
+                        GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-btn">
+                        <span class="btn-icon">▣</span>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2025 MJ. Built with passion and caffeine.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Back to Top ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
